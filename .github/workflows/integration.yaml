@@ -43,13 +43,13 @@ jobs:
 
       # Cache the downloaded Postgres tarballs (~10MB each × 6 versions).
       - name: Cache postgres binaries
-        uses: actions/cache@v5
+        uses: actions/cache@v6
         with:
           path: ~/.cache/pgxporter/postgres
           key: pg-binaries-${{ matrix.pg }}-v0.0.5
 
       - name: Go module cache
-        uses: actions/cache@v5
+        uses: actions/cache@v6
         with:
           path: |
             ~/go/pkg/mod
